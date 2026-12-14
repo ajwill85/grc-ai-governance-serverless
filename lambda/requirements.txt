@@ -1,6 +1,6 @@
 # Lambda-specific dependencies
 mangum==0.17.0
-boto3==1.34.0
+boto3==1.44.23
 botocore==1.34.0
 
 # FastAPI and dependencies
