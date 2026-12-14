@@ -34,4 +34,4 @@ safety>=2.3.0
 
 # Reporting
 jinja2>=3.1.6
-matplotlib>=3.7.0
+matplotlib>=3.11.2
