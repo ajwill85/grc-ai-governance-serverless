@@ -27,7 +27,7 @@ mypy>=1.5.0
 
 # Security scanning
 bandit>=1.9.2
-safety>=2.3.0
+safety>=3.8.1
 
 # OPA integration (optional - requires OPA binary installed)
 # opa-python>=0.1.0
