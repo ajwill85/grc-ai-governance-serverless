@@ -19,7 +19,7 @@ psycopg2-binary==2.9.9
 # Scanners
 # Minimum releases that publish Python 3.12 wheels.
 pandas==2.1.1
-numpy==1.26.0
+numpy==2.5.5
 pyyaml==6.0.1
 
 # Utilities
