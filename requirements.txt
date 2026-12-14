@@ -22,7 +22,7 @@ moto>=5.1.19  # AWS mocking for tests
 
 # Code quality
 black>=25.11.0
-flake8>=6.0.0
+flake8>=7.5.0
 mypy>=1.5.0
 
 # Security scanning
