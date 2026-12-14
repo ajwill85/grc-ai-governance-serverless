@@ -10,7 +10,7 @@ fastapi==0.164.0
 starlette==1.6.0
 pydantic==2.9.0
 python-multipart==0.0.34
-uvicorn==0.24.0
+uvicorn==0.56.0
 
 # Database
 sqlalchemy==2.0.23
