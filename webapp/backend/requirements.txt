@@ -21,7 +21,7 @@ boto3>=1.34.0
 botocore>=1.34.0
 
 # Task Queue
-celery>=5.3.4
+celery>=5.7.0
 redis>=5.0.1
 
 # Data Validation
