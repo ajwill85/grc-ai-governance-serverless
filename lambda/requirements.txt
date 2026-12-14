@@ -20,7 +20,7 @@ psycopg2-binary==2.9.9
 # Minimum releases that publish Python 3.12 wheels.
 pandas==2.1.1
 numpy==1.26.0
-pyyaml==6.0.1
+pyyaml==6.0.4
 
 # Utilities
 python-dateutil==2.8.2
